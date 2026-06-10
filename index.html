@@ -1,1 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Futuro Melhor Verde - Água na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <!-- Cabeçalho -->
+    <header>
+        <div class="logo">
+            <h1>🌿 Futuro Melhor Verde</h1>
+            <p>Água que alimenta, futuro que sustenta</p>
+        </div>
+        <!-- Menu de navegação -->
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#problema">O Problema</a></li>
+                <li><a href="#dicas">Dicas</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#videos">Vídeos</a></li>
+                <li><a href="#grafico">Gráfico</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <!-- SEÇÃO INÍCIO -->
+        <section id="inicio" class="section">
+            <h2>🌱 Bem-vindo ao Futuro Melhor Verde</h2>
+            <p>Você sabia que a agricultura consome cerca de <strong>70% da água doce</strong> do planeta? E que muito dessa água é desperdiçada?</p>
+            <p>Nosso objetivo é ensinar formas simples e eficientes de economizar água no campo, unindo <strong>tecnologia, sustentabilidade e consciência ambiental</strong>.</p>
+            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=600" alt="Plantação sustentável com irrigação eficiente" class="imagem-destaque">
+        </section>
+
+        <!-- SEÇÃO PROBLEMA -->
+        <section id="problema" class="section">
+            <h2>💧 O problema: desperdício de água na agricultura</h2>
+            <p>Sistemas de irrigação mal planejados, vazamentos e falta de tecnologia fazem com que até <strong>50% da água</strong> usada no campo seja perdida.</p>
+            <p>Isso significa menos água para os rios, para as pessoas e para as próximas gerações. Enquanto isso, muitas regiões sofrem com a seca.</p>
+            <p><strong>Exemplo:</strong> Uma fazenda que irriga por 4 horas com método antigo pode desperdiçar o equivalente a 10 piscinas olímpicas por ano!</p>
+        </section>
+
+        <!-- SEÇÃO DICAS SUSTENTÁVEIS -->
+        <section id="dicas" class="section">
+            <h2>🌿 Dicas sustentáveis para economizar água</h2>
+            <ul class="lista-dicas">
+                <li>💡 Use irrigação por gotejamento – reduz o desperdício em até 60%.</li>
+                <li>💡 Reutilize água da chuva com cisternas.</li>
+                <li>💡 Monitore o solo com sensores de umidade.</li>
+                <li>💡 Irrigue no início da manhã ou à noite para evitar evaporação.</li>
+                <li>💡 Faça manutenção regular nos canos e sistemas.</li>
+            </ul>
+        </section>
+
+        <!-- SEÇÃO QUIZ (FUNCIONALIDADE PRINCIPAL) -->
+        <section id="quiz" class="section">
+            <h2>🧠 Quiz da Água – Aprenda com mini histórias</h2>
+            <p>Responda as perguntas abaixo e veja quanto você sabe sobre o uso consciente da água na agricultura.</p>
+            
+            <div id="quiz-container">
+                <div id="pergunta-container">
+                    <p id="pergunta-texto"></p>
+                    <div id="alternativas"></div>
+                </div>
+                <div id="resultado-container" style="display: none;">
+                    <h3>🎯 Seu resultado:</h3>
+                    <p id="resultado-texto"></p>
+                    <button id="reiniciar-quiz">🔄 Refazer Quiz</button>
+                </div>
+                <div id="quiz-status">
+                    <p>Pergunta <span id="pergunta-atual">0</span> de <span id="total-perguntas">0</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO VÍDEOS CURTOS -->
+        <section id="videos" class="section">
+            <h2>📹 Vídeos curtos para entender melhor</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/6xCiHhB-e_k" title="Dicas de economia de água na agricultura" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>Assista e descubra como pequenas mudanças fazem grande diferença.</p>
+        </section>
+
+        <!-- SEÇÃO GRÁFICO (AUTORAL) -->
+        <section id="grafico" class="section">
+            <h2>📊 Gráfico: irrigação correta vs desperdício</h2>
+            <div class="grafico-container">
+                <div class="barra-container">
+                    <div class="barra-label">Irrigação tradicional</div>
+                    <div class="barra-fundo">
+                        <div class="barra barra-ruim" style="width: 100%;">100%</div>
+                    </div>
+                    <div class="barra-desc">Alto desperdício</div>
+                </div>
+                <div class="barra-container">
+                    <div class="barra-label">Irrigação por gotejamento</div>
+                    <div class="barra-fundo">
+                        <div class="barra barra-bom" style="width: 30%;">30%</div>
+                    </div>
+                    <div class="barra-desc">Economia de 70% de água</div>
+                </div>
+                <div class="barra-container">
+                    <div class="barra-label">Com reuso de água da chuva</div>
+                    <div class="barra-fundo">
+                        <div class="barra barra-bom" style="width: 20%;">20%</div>
+                    </div>
+                    <div class="barra-desc">Máxima eficiência</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO CONCLUSÃO -->
+        <section id="conclusao" class="section">
+            <h2>🌎 Conclusão</h2>
+            <p><strong>"Agro forte, futuro sustentável"</strong> significa produzir alimentos sem destruir os recursos naturais. Com pequenas atitudes e o uso da tecnologia, podemos economizar água, proteger o meio ambiente e garantir um futuro melhor para todos.</p>
+            <p>💚 <strong>Futuro Melhor Verde</strong> – por uma agricultura que respeita a água e a vida.</p>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Projeto desenvolvido para o Concurso Agrinho 2026 - Categoria Front-End</p>
+        <p>Tema: Agro forte, futuro sustentável | Desperdício de água na agricultura</p>
+        <p>© Futuro Melhor Verde - Todos os conteúdos são autorais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
