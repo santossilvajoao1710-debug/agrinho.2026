@@ -1,1 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #1a3c2c;
+    background-color: #f0f7f2;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #0b5e2e, #0a8a3f);
+    color: white;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.25rem;
+}
+
+.logo p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 0.75rem;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 0;
+    transition: border-bottom 0.3s;
+}
+
+.menu a:hover {
+    border-bottom: 2px solid #ffd966;
+}
+
+/* Main e seções */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.section {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    scroll-margin-top: 120px;
+}
+
+.section h2 {
+    color: #0b5e2e;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #0b5e2e;
+    padding-left: 1rem;
+}
+
+.imagem-destaque {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 15px;
+    margin-top: 1rem;
+    display: block;
+}
+
+.lista-dicas {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lista-dicas li {
+    background: #e8f5e9;
+    margin: 0.75rem 0;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+/* Quiz */
+#quiz-container {
+    background: #eef5ee;
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+#pergunta-texto {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+#alternativas {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.alternativa {
+    background: white;
+    border: 2px solid #c8e6c9;
+    border-radius: 40px;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.alternativa:hover {
+    background: #c8e6c9;
+    transform: scale(1.01);
+}
+
+.alternativa.selecionada {
+    background: #0b5e2e;
+    border-color: #0b5e2e;
+    color: white;
+}
+
+.btn-proximo {
+    background: #0b5e2e;
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-proximo:hover {
+    background: #0a8a3f;
+}
+
+#resultado-container {
+    text-align: center;
+    padding: 1rem;
+}
+
+#reiniciar-quiz {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 40px;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+#quiz-status {
+    margin-top: 1rem;
+    text-align: right;
+    font-weight: bold;
+}
+
+/* Vídeos */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Gráfico */
+.grafico-container {
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 1.5rem;
+}
+
+.barra-container {
+    margin-bottom: 1.5rem;
+}
+
+.barra-label {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+.barra-fundo {
+    background-color: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 35px;
+}
+
+.barra {
+    background-color: #0b5e2e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    height: 100%;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.barra-ruim {
+    background-color: #d32f2f;
+}
+
+.barra-bom {
+    background-color: #2e7d32;
+}
+
+.barra-desc {
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    color: #555;
+}
+
+/* Rodapé */
+footer {
+    background: #0b5e2e;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    font-size: 0.85rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .menu {
+        justify-content: center;
+        gap: 0.8rem;
+        flex-wrap: wrap;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+    
+    .section {
+        padding: 1rem;
+    }
+    
+    .barra {
+        font-size: 0.7rem;
+    }
+}
